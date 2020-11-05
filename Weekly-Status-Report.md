@@ -68,6 +68,4 @@ Group was created on October 29th, 2020
 ### Team Retrospective
 For Week 1, we came together and assigned the roles that we will maintain over the course of this project. Mahmmoud was assigned as the Project Lead, Ivy as the Communications Lead, Sam as the Merger, and Stephanie as the Scribe. We divided up the task list so that each person was responsible for completing two tasks. All tasks got completed on time and we did not encounter any issues or challenges. 
 
-![Activity Flow Diagram](https://i.imgur.com/aj7gk14.png)
-
 ### ## ### 
