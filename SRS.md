@@ -37,6 +37,7 @@ Search requirements
 * Gender of dog
 * Breed
 * Age of dog
+
 The user looks through dogs filtered through the search requirements swiping left if they do not like the dog and swiping right if they do like it
 The user can tap on the dog for more information
 After compiling a list of dogs the user likes they can store it for later use
