@@ -47,6 +47,7 @@ Activity Summary
 
 |Hours|Task Name|Notes|Staff|
 | ----- | ----- | ----- | ----- |
+| Week 1 | ----- | ----- | ----- |
 0.5|List of Steps||Ivy|
 0.5|Assumptions||Ivy|
 0.5|User Narrative||Sam
@@ -57,28 +58,13 @@ Activity Summary
 1|Test Plan||Mahmmoud
 | Week 2 | ----- | ----- | ----- |
 ||Class Diagrams||Ivy
-||Preliminary Interface Designs|Ivy
+||Preliminary Interface Designs||Ivy
 ||System Technical Requirements||Sam
-
-
-Sequence Diagrams
-Finished by Sam
-
-
-Entity Relationship Diagrams
-Finished by Stephanie
-
-
-State Diagrams
-Finished by Stephanie
-
-
-Class Responsibility Collaborator
-Finished by Mahmmoud
-
-
-Task Object Response
-Finished by Mahmmoud
+||Sequence Diagrams||Sam
+||Entity Relationship Diagrams||Stephanie
+||State Diagrams||Stephanie
+||Class Responsibility Collaborator||Mahmmoud
+||Task Object Responsibility||Mahmmoud
 
 Team Retrospective
 For Week 1, we came together and assigned the roles that we will maintain over the course of this project. Mahmmoud was assigned as the Project Lead, Ivy as the Communications Lead, Sam as the Merger, and Stephanie as the Scribe. We divided up the task list so that each person was responsible for completing two tasks. All tasks got completed on time and we did not encounter any issues or challenges. 
