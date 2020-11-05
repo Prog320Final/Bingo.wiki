@@ -84,10 +84,4 @@ For Week 1, we came together and assigned the roles that we will maintain over t
 
 ![Activity Flow Diagram](https://i.imgur.com/aj7gk14.png)
 
-| Name  | Primary role | Secondary role |
-| ------------- | ------------- | ------------- |
-|Mahmmoud Alnouri|Project Lead|Merge|
-|Stephanie McGinty|Scribe| Communications|
-|Ivy Tran |Communications| Scribe|
-|Sam Carson |Merge Management|Lead|
 ### ## ### 
