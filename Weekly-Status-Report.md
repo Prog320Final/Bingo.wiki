@@ -23,7 +23,8 @@ Group was created on October 29th, 2020
 |Sam Carson|Merge Management|Project Lead|
 
 Work Breakdown Structure (WBS)
-
+|ID|Task Name|Dependencies|Resources|Duration|Start Date|Stop Date|Staff|Project Planning|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 ID
 Task Name 
