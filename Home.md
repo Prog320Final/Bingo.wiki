@@ -293,7 +293,8 @@ For Week 1, we came together and assigned the roles that we will maintain over t
 
 | Name  | Primary role | Secondary role |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  |            |
-| Content Cell  | Content Cell  |     |
-
+|Mahmmoud Alnouri|Project Lead|Merge|
+|Stephanie McGinty|Scribe| Communications|
+|Ivy Tran |Communications| Scribe|
+|Sam Carson |Merge Management|Lead|
 ### ## ### 
