@@ -44,30 +44,16 @@ Work Breakdown Structure (WBS)
 |2.9|TOR|||2 days|11/02|11/04|Mahmmoud|
 
 Activity Summary
-|ID|Hours|Task Name|Notes|Staff|
-| ----- | ----- | ----- | ----- | ----- |
-| ---- | ---- | ---- | ----- | ----- |
-0.5
-List of Steps
-Finished by Ivy
-0.5
-Assumptions
-Finished by Ivy
-0.5
-User Narrative
-Finished by Sam
-0.5
-Use-Case Scenarios
-Finished by Sam
-0.5
-Activity Flow Diagram
-Finished by Stephanie
-0.5
-Scope
-Finished by Stephanie
-0.5
-Requirements
-Finished by Mahmmoud
+|Hours|Task Name|Notes|Staff|
+| ----- | ----- | ----- | ----- |
+0.5|List of Steps||Ivy|
+0.5|Assumptions||Ivy|
+0.5|User Narrative|Sam
+0.5|Use-Case Scenarios|Sam
+0.5|Activity Flow Diagram|Stephanie
+0.5|Scope|Stephanie
+0.5|Requirements|Mahmmoud
+
 1
 Test Plan
 Finished by Mahmmoud
