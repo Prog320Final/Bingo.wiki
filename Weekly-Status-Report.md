@@ -45,7 +45,7 @@ Work Breakdown Structure (WBS)
 
 Activity Summary
 |Hours|Task Name|Notes|Staff|
-| ----- | ----- | ----- | ----- |
+| Week 1 | ----- | ----- | ----- |
 0.5|List of Steps||Ivy|
 0.5|Assumptions||Ivy|
 0.5|User Narrative||Sam
@@ -53,27 +53,11 @@ Activity Summary
 0.5|Activity Flow Diagram||Stephanie
 0.5|Scope||Stephanie
 0.5|Requirements||Mahmmoud
-
-1
-Test Plan
-Finished by Mahmmoud
-
-Week 2
-Hours 
-Task Name 
-Notes
-
-
-Class Diagrams
-Finished by Ivy
-
-
-Preliminary Interface Designs
-Finished by Ivy
-
-
-System Technical Requirements 
-Finished by Sam
+1|Test Plan||Mahmmoud
+| Week 2 | ----- | ----- | ----- |
+||Class Diagrams||Ivy
+||Preliminary Interface Designs|Ivy
+||System Technical Requirements||Sam
 
 
 Sequence Diagrams
