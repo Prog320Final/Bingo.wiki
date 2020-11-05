@@ -48,11 +48,11 @@ Activity Summary
 | ----- | ----- | ----- | ----- |
 0.5|List of Steps||Ivy|
 0.5|Assumptions||Ivy|
-0.5|User Narrative|Sam
-0.5|Use-Case Scenarios|Sam
-0.5|Activity Flow Diagram|Stephanie
-0.5|Scope|Stephanie
-0.5|Requirements|Mahmmoud
+0.5|User Narrative||Sam
+0.5|Use-Case Scenarios||Sam
+0.5|Activity Flow Diagram||Stephanie
+0.5|Scope||Stephanie
+0.5|Requirements||Mahmmoud
 
 1
 Test Plan
