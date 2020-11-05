@@ -60,8 +60,8 @@ Group was created on October 29th, 2020
 ||Preliminary Interface Designs||Ivy
 ||System Technical Requirements||Sam
 ||Sequence Diagrams||Sam
-||Entity Relationship Diagrams||Stephanie
-||State Diagrams||Stephanie
+|1|Entity Relationship Diagrams||Stephanie
+|1.5|State Diagrams||Stephanie
 ||Class Responsibility Collaborator||Mahmmoud
 ||Task Object Responsibility||Mahmmoud
 
