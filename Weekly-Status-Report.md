@@ -54,7 +54,7 @@ Activity Summary
 0.5|Activity Flow Diagram||Stephanie
 0.5|Scope||Stephanie
 0.5|Requirements||Mahmmoud
-1|Test Plan||Mahmmoud|
+1|Test Plan||Mahmmoud
 | Week 2 | ----- | ----- | ----- |
 ||Class Diagrams||Ivy
 ||Preliminary Interface Designs|Ivy
