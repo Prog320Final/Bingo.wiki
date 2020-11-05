@@ -17,6 +17,8 @@ In this version of Bingo, users are given contact information for the local shel
 
 ### Activity Flow Diagram
 
+![Activity Flow Diagram](https://i.imgur.com/aj7gk14.png)
+
 ### State Diagram
 
 ### Entity Relationship Diagram 
