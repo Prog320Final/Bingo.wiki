@@ -44,8 +44,9 @@ Work Breakdown Structure (WBS)
 |2.9|TOR|||2 days|11/02|11/04|Mahmmoud|
 
 Activity Summary
+
 |Hours|Task Name|Notes|Staff|
-| Week 1 | ----- | ----- | ----- |
+| ----- | ----- | ----- | ----- |
 0.5|List of Steps||Ivy|
 0.5|Assumptions||Ivy|
 0.5|User Narrative||Sam
