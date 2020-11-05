@@ -54,40 +54,18 @@ The system must be able to search within a radius from a location, for nearby an
 
 ### Test Plan/Requirements
 
-
-|ID
-|Requirement
-|Test
-|1
-|Launch app
-|Home page loads successfully
-|2
-|Account creation
-|Registration successful
-|2.1
-|Account login
-|Login successful
-|3
-|Search
-|Search page loads successfully
-|3.1
-|Filtered search
-|Search reloads with filter parameters
-|3.2
-|Liking/Saving dog profile
-|Like action saves dog to user’s account
-|3.3
-|Disliking/Skipping dog profile
-|Skip action loads new dog profile
-|3.4
-|View more information
-|View more info action reveals extended dog profile information
-|3.5
-|Linking/accessing dog PetFinder page
-|Link on dog profile leads user to dog’s adoption page on PetFinder.com
-|4
-|Saved dog profiles page
-|Page loads list of dog profiles user has saved to their account
+|ID|Requirement|Test
+| ---- | ---- | ---- |
+|1|Launch app|Home page loads successfully
+|2|Account creation|Registration successful
+|2.1|Account login|Login successful
+|3|Search|Search page loads successfully
+|3.1|Filtered search|Search reloads with filter parameters
+|3.2|Liking/Saving dog profile|Like action saves dog to user’s account
+|3.3|Disliking/Skipping dog profile|Skip action loads new dog profile
+|3.4|View more information|View more info action reveals extended dog profile information
+|3.5|Linking/accessing dog PetFinder page|Link on dog profile leads user to dog’s adoption page on PetFinder.com
+|4|Saved dog profiles page|Page loads list of dog profiles user has saved to their account
 
 ### Test Plan
 
