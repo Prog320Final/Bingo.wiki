@@ -23,202 +23,25 @@ Group was created on October 29th, 2020
 |Sam Carson|Merge Management|Project Lead|
 
 Work Breakdown Structure (WBS)
-|ID|Task Name|Dependencies|Resources|Duration|Start Date|Stop Date|Staff|Project Planning|
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-
-ID
-Task Name 
-Dependencies 
-Resources
-Duration
-Start Date 
-Stop Date 
-Staff
-1
-Project Planning
-
-
-
-
-
-
-
-
-
-
-
-
-1.1
-Scope
-
-
-
-
-2 days
-10/28
-10/29
-Stephanie
-1.2
-Assumptions
-
-
-
-
-2 days
-10/28
-10/29
-Ivy
-1.3
-User Narratives
-
-
-
-
-2 days
-10/28
-10/29
-Sam
-1.4
-Use-Case Scenarios
-
-
-
-
-2 days
-10/28
-10/29
-Sam
-1.5
-Activity Flow
-
-
-
-
-2 days
-10/28
-10/29
-Stephanie
-1.6
-List of Steps
-
-
-
-
-2 days
-10/28
-10/29
-Ivy
-1.7
-Requirements
-
-
-
-
-2 days
-10/28
-10/29
-Mahmmoud
-1.8
-Test Plan
-
-
-
-
-2 days
-10/28
-10/29
-Mahmmoud
-
-
-ID
-Task Name 
-Dependencies 
-Resources
-Duration
-Start Date 
-Stop Date 
-Staff
-2.1
-Preliminary Interface Designs
-
-
-
-
-2 days
-11/02
-11/04
-Ivy
-2.2
-Class Diagrams
-
-
-
-
-2 days
-11/02
-11/04
-Ivy
-2.3
-System Technical Requirements
-
-
-
-
-2 days
-11/02
-11/04
-Sam
-2.4
-Sequence Diagrams
-
-
-
-
-2 days
-11/02
-11/04
-Sam
-2.5
-ERD
-
-
-
-
-2 days
-11/02
-11/04
-Stephanie
-2.6
-State Diagrams
-
-
-
-
-2 days
-11/02
-11/04
-Stephanie
-2.7
-CRC
-
-
-
-
-2 days
-11/02
-11/04
-Mahmmoud
-2.8
-TOR
-
-
-
-
-2 days
-11/02
-11/04
-Mahmmoud
-
+|ID|Task Name|Dependencies|Resources|Duration|Start Date|Stop Date|Staff|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|1|Project Planning| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|1.1|Scope|||2 days|10/28|10/29|Stephanie|
+|1.2|Assumptions|||2 days|10/28|10/29|Ivy|
+|1.3|User Narratives|||2 days|10/28|10/29|Sam|
+|1.4|Use-Case Scenarios|||2 days|10/28|10/29|Sam|
+|1.5|Activity Flow|||2 days|10/28|10/29|Stephanie|
+|1.6|List of Steps|||2 days|10/28|10/29|Ivy|
+|1.7|Requirements|||2 days|10/28|10/29|Mahmmoud|
+|1.8|Test Plan|||2 days|10/28|10/29|Mahmmoud|
+|2.1|Preliminary Interface Designs|||2 days|11/02|11/04|Ivy|
+|2.2|Class Diagrams|||2 days|11/02|11/04|Ivy|
+|2.3|System Technical Requirements|||2 days|11/02|11/04|Sam|
+|2.4|Sequence Diagrams|||2 days|11/02|11/04|Sam|
+|2.5|Entity Relationship Diagram|||2 days|11/02|11/04|Stephanie|
+|2.6|State Diagrams|||2 days|11/02|11/04|Stephanie|
+|2.8|CRC|||2 days|11/02|11/04|Mahmmoud|
+|2.9|TOR|||2 days|11/02|11/04|Mahmmoud|
 
 Activity Summary
 
