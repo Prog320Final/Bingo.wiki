@@ -28,14 +28,17 @@ Project Team:
   * Skills - ASP.NET, MVC, git, GitHub, (Backend design)
 
 
-Task Assignments: Tasks will be assigned weekly based on overall group consensus. Tasks will be kept track of on Project Boards on GitHub starting Week 2.
+_Task Assignments_: Tasks will be assigned weekly based on overall group consensus. Tasks will be kept track of on Project Boards on GitHub starting Week 2.
 Communication Platforms: The team will primarily be using Microsoft Teams and Zoom to conduct team meetings and communicate with each other. Google Docs will be used for collaboration on documents.
 Documentation:  Our team will be using Times New Roman font, size 12, double-spaced. We will be using tabs for code.
 
-Activity Logs: Activity logs will be used to track the amount of work and time each team member has spent on a given task. Individual activity logs will be turned in to the scribe by Friday night of each week.
-Change Management: We’ll be using a kanban board on GitHub to list our to-do’s, in progress’, and finished tasks. Once the cards have been submitted to the finished column, Sam will merge each team member's branch to the master branch.
-Weekly Meetings: Our weekly meetings will be on Mondays, Wednesdays, and Thursdays from 3pm to 5pm. All members are expected to come. The team must be given a prior notice for not being able to attend a team meeting.
-Deadlines: Work is expected to come on Friday night, barring unforeseen issues. Any reason for missing an assigned deadline must be given with at least 6 hours notice and an estimate of a task completion date and time for the work missed.
+_Activity Logs_: Activity logs will be used to track the amount of work and time each team member has spent on a given task. Individual activity logs will be turned in to the scribe by Friday night of each week.
+
+_Change Management_: We’ll be using a kanban board on GitHub to list our to-do’s, in progress’, and finished tasks. Once the cards have been submitted to the finished column, Sam will merge each team member's branch to the master branch.
+
+_Weekly Meetings_: Our weekly meetings will be on Mondays, Wednesdays, and Thursdays from 3pm to 5pm. All members are expected to come. The team must be given a prior notice for not being able to attend a team meeting.
+
+_Deadlines_: Work is expected to come on Friday night, barring unforeseen issues. Any reason for missing an assigned deadline must be given with at least 6 hours notice and an estimate of a task completion date and time for the work missed.
 
 Each member of the team is expected to contribute an equal amount to the project as a whole. Members are assigned individual tasks and are responsible to complete the tasks before the agreed due date. If a member is having difficulty completing a task, it is their responsibility to notify the team so everyone is aware of the situation. In this case, the team can meet via Teams and collaborate to complete the task before the due date. Each member is assigned a primary and secondary role of the team. The secondary roles are designed as a backup/assistance role to the primary role member. The team will be using a kanban board to track to-do tasks and each member is responsible to claim tasks and update their status when working on the tasks to ensure the remainder of the team is up to date with the project's progress.  
 
