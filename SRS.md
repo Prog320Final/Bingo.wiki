@@ -13,7 +13,7 @@ In this version of Bingo, users are given contact information for the local shel
 
 ### Use Case Scenario
 
-![Use Case Scenario Diagram](https://i.imgur.com/sMYadgb.png)
+![Use Case Scenario Diagram](https://i.imgur.com/E8Dm8UF.png)
 
 ### Activity Flow Diagram
 
