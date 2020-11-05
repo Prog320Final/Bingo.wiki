@@ -46,7 +46,7 @@ Work Breakdown Structure (WBS)
 Activity Summary
 |ID|Hours|Task Name|Notes|Staff|
 | ----- | ----- | ----- | ----- | ----- |
-|1| ---- |Project Planning| ----- | ----- |
+| ---- | ---- | ---- | ----- | ----- |
 0.5
 List of Steps
 Finished by Ivy
