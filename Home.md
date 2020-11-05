@@ -17,10 +17,12 @@ Group was created on October 29th, 2020
 ### Roles
 {Primary, sec} 
 
-* Mahmmoud Alnouri {Project Lead, Merge}
-* Stephanie McGinty {Scribe, Communications}
-* Ivy Tran {Communications, Scribe}
-* Sam Carson {Merge Management, Lead}
+| Name  | Primary role | Secondary role |
+| ------------- | ------------- | ------------- |
+|Mahmmoud Alnouri|Project Lead|Merge Management|
+|Stephanie McGinty|Scribe|Communications|
+|Ivy Tran|Communications|Scribe|
+|Sam Carson|Merge Management|Project Lead|
 
 Work Breakdown Structure (WBS)
 
@@ -291,10 +293,5 @@ For Week 1, we came together and assigned the roles that we will maintain over t
 
 ![Activity Flow Diagram](https://i.imgur.com/aj7gk14.png)
 
-| Name  | Primary role | Secondary role |
-| ------------- | ------------- | ------------- |
-|Mahmmoud Alnouri|Project Lead|Merge|
-|Stephanie McGinty|Scribe| Communications|
-|Ivy Tran |Communications| Scribe|
-|Sam Carson |Merge Management|Lead|
+
 ### ## ### 
