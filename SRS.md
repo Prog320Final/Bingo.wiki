@@ -13,11 +13,11 @@ In this version of Bingo, users are given contact information for the local shel
 
 ### Use Case Scenario
 
-![Use Case Scenario Diagram](https://i.imgur.com/E8Dm8UF.png)
+<img src="https://i.ibb.co/gPVKjnX/Screen-Shot-2020-11-05-at-3-14-57-PM.png" alt="Screen-Shot-2020-11-05-at-3-14-57-PM" border="0">
 
 ### Activity Flow Diagram
 
-![Activity Flow Diagram](https://i.imgur.com/aj7gk14.png)
+<img src="https://i.ibb.co/9VcJv2k/Screen-Shot-2020-11-05-at-3-23-40-PM.png" alt="Screen-Shot-2020-11-05-at-3-23-40-PM" border="0">
 
 ### State Diagram
 <img src="https://i.ibb.co/5FKLPk8/Screen-Shot-2020-11-05-at-3-26-44-PM.png" alt="Screen-Shot-2020-11-05-at-3-26-44-PM" border="0">
