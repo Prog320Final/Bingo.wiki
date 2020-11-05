@@ -15,12 +15,12 @@ Group was created on October 29th, 2020
 ### Task Management: https://github.com/orgs/Prog320Final/projects/1
 
 ### Roles
-{Primary, sec} 
-
-* Mahmmoud Alnouri {Project Lead, Merge}
-* Stephanie McGinty {Scribe, Communications}
-* Ivy Tran {Communications, Scribe}
-* Sam Carson {Merge Management, Lead}
+| Name  | Primary role | Secondary role |
+| ------------- | ------------- | ------------- |
+|Mahmmoud Alnouri|Project Lead|Merge Management|
+|Stephanie McGinty|Scribe|Communications|
+|Ivy Tran|Communications|Scribe|
+|Sam Carson|Merge Management|Project Lead|
 
 Work Breakdown Structure (WBS)
 
