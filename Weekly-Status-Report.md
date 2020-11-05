@@ -44,10 +44,9 @@ Work Breakdown Structure (WBS)
 |2.9|TOR|||2 days|11/02|11/04|Mahmmoud|
 
 Activity Summary
-
-Hours 
-Task Name 
-Notes
+|ID|Hours|Task Name|Notes|Staff|
+| ----- | ----- | ----- | ----- | ----- |
+|1| ---- |Project Planning| ----- | ----- |
 0.5
 List of Steps
 Finished by Ivy
