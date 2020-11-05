@@ -26,8 +26,10 @@ In this version of Bingo, users are given contact information for the local shel
 <img src="https://i.ibb.co/f2SB4PQ/Screen-Shot-2020-11-05-at-3-30-45-PM.png" alt="Screen-Shot-2020-11-05-at-3-30-45-PM" border="0">
 
 ### System Technical Requirements
+<img src="https://i.ibb.co/sPVHTHY/Screen-Shot-2020-11-05-at-3-39-27-PM.png" alt="Screen-Shot-2020-11-05-at-3-39-27-PM" border="0">
 
 ### Sequence Diagram
+<img src="https://i.ibb.co/qjG7qGS/Screen-Shot-2020-11-05-at-3-42-33-PM.png" alt="Screen-Shot-2020-11-05-at-3-42-33-PM" border="0">
 
 ### Assumptions
 
