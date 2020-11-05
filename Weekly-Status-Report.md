@@ -24,8 +24,8 @@ Group was created on October 29th, 2020
 
 Work Breakdown Structure (WBS)
 |ID|Task Name|Dependencies|Resources|Duration|Start Date|Stop Date|Staff|
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|1|Project Planning| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
+|1|Project Planning| ----- | ----- | ----- | ----- | ----- | ----- |
 |1.1|Scope|||2 days|10/28|10/29|Stephanie|
 |1.2|Assumptions|||2 days|10/28|10/29|Ivy|
 |1.3|User Narratives|||2 days|10/28|10/29|Sam|
