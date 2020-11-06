@@ -30,12 +30,13 @@ In this version of Bingo, users are given contact information for the local shel
 
 ### Sequence Diagram
 <img src="https://i.ibb.co/qjG7qGS/Screen-Shot-2020-11-05-at-3-42-33-PM.png" alt="Screen-Shot-2020-11-05-at-3-42-33-PM" border="0">
-###Preliminary Interface Design 
+
+### Preliminary Interface Design 
 <img src="https://i.ibb.co/7XX7g8w/IMG-1036.png" alt="IMG-1036" border="0">
 <img src="https://i.ibb.co/c1Y9jLV/IMG-1038.png" alt="IMG-1038" border="0">
 <img src="https://i.ibb.co/NmJzZLQ/IMG-1037.png" alt="IMG-1037" border="0">
 
-###Class Diagram
+### Class Diagram
 <img src="https://i.ibb.co/V3PsF5T/Screenshot-2020-11-05-153355.png" alt="Screenshot-2020-11-05-153355" border="0">
 
 ### Assumptions
