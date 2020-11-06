@@ -58,8 +58,8 @@ Group was created on October 29th, 2020
 | Week 2 | ----- | ----- | ----- |
 ||Class Diagrams||Ivy
 ||Preliminary Interface Designs||Ivy
-||System Technical Requirements||Sam
-||Sequence Diagrams||Sam
+|1|System Technical Requirements||Sam
+|1.5|Sequence Diagrams||Sam
 |1|Entity Relationship Diagrams||Stephanie
 |1.5|State Diagrams||Stephanie
 ||Class Responsibility Collaborator||Mahmmoud
