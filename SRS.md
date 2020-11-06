@@ -35,6 +35,11 @@ In this version of Bingo, users are given contact information for the local shel
 
 Bingo is a proof of concept to show how such a pet finding app could work given more time and budget. The app will be confined to looking for dogs to keep the search functions simple and easy to keep track of. The user will be able to create a list of saved dogs at shelters near them. Users are only able to see dogs from shelters that are in their search radius (using the pet finder API), they cannot set dogs up for adoption. 
 
+###Preliminary Interface Design 
+<img src="https://i.ibb.co/7XX7g8w/IMG-1036.png" alt="IMG-1036" border="0">
+<img src="https://i.ibb.co/c1Y9jLV/IMG-1038.png" alt="IMG-1038" border="0">
+<img src="https://i.ibb.co/NmJzZLQ/IMG-1037.png" alt="IMG-1037" border="0">
+
 ### List of Steps
 
 If the user has an account
