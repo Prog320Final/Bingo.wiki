@@ -56,8 +56,8 @@ Group was created on October 29th, 2020
 0.5|Requirements||Mahmmoud
 1|Test Plan||Mahmmoud
 | Week 2 | ----- | ----- | ----- |
-||Class Diagrams||Ivy
-||Preliminary Interface Designs||Ivy
+|1|Class Diagrams||Ivy
+|.5|Preliminary Interface Designs||Ivy
 |1|System Technical Requirements||Sam
 |1.5|Sequence Diagrams||Sam
 |1|Entity Relationship Diagrams||Stephanie
