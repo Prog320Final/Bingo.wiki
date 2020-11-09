@@ -62,8 +62,8 @@ Group was created on October 29th, 2020
 |1.5|Sequence Diagrams||Sam
 |1|Entity Relationship Diagrams||Stephanie
 |1.5|State Diagrams||Stephanie
-||Class Responsibility Collaborator||Mahmmoud
-||Task Object Responsibility||Mahmmoud
+|1|Class Responsibility Collaborator||Mahmmoud
+|1|Task Object Responsibility||Mahmmoud
 
 ### Team Retrospective
 **Week 1** - We came together and assigned the roles that we will maintain over the course of this project. Mahmmoud was assigned as the Project Lead, Ivy as the Communications Lead, Sam as the Merger, and Stephanie as the Scribe. We divided up the task list so that each person was responsible for completing two tasks. All tasks got completed on time and we did not encounter any issues or challenges. 
