@@ -45,6 +45,14 @@ In this version of Bingo, users are given contact information for the local shel
 | Class | Collaborator | Responsibility |
 | ---- | ---- | ---- |
 | Dog || get, save and return the name, breed, gender and location of a dog |
+| UserAccount | Dog | store and return information of saved dogs |
+
+
+### Task Object Responsibility
+
+| Task | Object | Responsibility |
+| ---- | ---- | ---- |
+| Get and return name, breed, gender and location of a dog | pet.get | Communicates with PetFinder API shelter database to provide a pet ID and returns the information of the dog |
 
 
 ### Assumptions
