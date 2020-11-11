@@ -5,7 +5,7 @@ Team Members: Mahmmoud Alnouri, Sam Carson, Stephanie McGinty, Ivy Tran
  V1.1
 
 ### User Story
-Bingo is the latest way to search and connect with adoptable dogs in the user’s area. Simply navigate to the site, sign up, and begin swiping through lists of animals by category; dog, breed, sex, and age. All suggestions are curated to be within the user's desired proximity and supplies the contact information to the shelter of the animals. The user can swipe left if they would like to pass on the suggested animal, or swipe right to save the animal for a later reference. The user can tap on the suggested animal to find more in-depth information. Further contact information is supplied to the shelter, making the adoption process convenient.
+Bingo is the latest way to search and connect with adoptable dogs in the user’s area. Simply navigate to the site, sign up, and begin swiping through lists of animals by category; dog, breed, sex, and age. All suggestions are curated to be within the user's desired proximity and supply the contact information to the shelter of the animals. The user can swipe left if they would like to pass on the suggested animal, or swipe right to save the animal for a later reference. The user can tap on the suggested animal to find more in-depth information. Further contact information is supplied to the shelter, making the adoption process convenient.
 ### Scope
 Bingo is an easy-to-use application for anyone looking for a new best friend. The application searches local shelters for dogs up for adoption in the user’s area. Users can swipe through dogs in nearby shelters, save the ones they like, and get links to find out how to adopt them.
 Users can make an account with Bingo, add a profile with their name, email address, and zip code, and then search for dogs within their search radius. Users can also filter search results depending on their preferences (age, breed, gender, size of the dog, etc.). Bingo presents users with a card with a dog’s photo, name, age, gender, and location. If the user is interested, they can click on the card for more information. The user then either swipe left if they are not interested in the dog or swipes right if they are interested. When a card is swiped right, it is saved and available for later viewing. 
@@ -44,7 +44,7 @@ In this version of Bingo, users are given contact information for the local shel
 
 | Class | Collaborator | Responsibility |
 | ---- | ---- | ---- |
-| Dog || get, save and return the name, breed, gender and location of a dog |
+| Dog || get, save and return the name, breed, gender, and location of a dog |
 | UserAccount | Dog | store and return information of saved dogs |
 
 
@@ -52,7 +52,7 @@ In this version of Bingo, users are given contact information for the local shel
 
 | Task | Object | Responsibility |
 | ---- | ---- | ---- |
-| Get and return name, breed, gender and location of a dog | pet.get | Communicates with PetFinder API shelter database to provide a pet ID and returns the information of the dog |
+| Get and return name, breed, gender, and location of a dog | pet.get | Communicates with PetFinder API shelter database to provide a pet ID and returns the information of the dog |
 
 
 ### Assumptions
@@ -82,6 +82,27 @@ The following steps apply if the user does not have an account on Bingo but they
 
 The system must be able to search within a radius from a location, for nearby animal shelters and available dogs for adoption, filtered by characteristics such as breed and age. The system should also allow for users to easily scroll through a list of dogs retrieved from its search and allow them to access a page, link, or information to move towards adopting the dog.
 
+### System Technical Requirments
+
+|ID|Requirement|Test
+| ---- | ---- | ---- |
+|1|Launch app|System returns homepage
+|2|System requests login|System returns user authentication
+|2.1|System requests Create Account|App returns unique user authentication
+|3|System presents a way to search and filter|System presents filter function on page
+|3.1|Sytem filters results by given parameters|System returns results of filter function from PetFinder API 
+|3.2|System presents a way to like dog profile|System presents 'like' button to right of dog photo
+|3.2.1|System adds 'liked' dog to saved list|System calls addDogToList function
+|3.3|System presents a way to dislike/skip dog profile|System presents 'skip' button to left of dog photo
+|3.3.1|System presents next dog to search results|System skips addDogToList function and returns next dog in search list to page
+|3.4|System presents the ability to view more information|System returns additional information of dog when photo is clicked
+|4|System presents a link to edit account and view saved list|Hamburger menu is presented on page in top right corner
+|4.1|System presents dropdown menu when hamburger menu is clicked|Dropdown menu function is returned on page
+|4.1.1|System presents saved list on click|System returns URL of saved list to page
+|4.1.2|System presents edit account on click|System returns URL of edit account to page
+|5|System presents list of the user's saved dogs|System returns save dog information from PetFinder API in list fromat on list page
+|6|System presents a way to edit user's username|Update function is returned on page
+
 ### Test Plan/Requirements
 
 |ID|Requirement|Test
@@ -94,8 +115,8 @@ The system must be able to search within a radius from a location, for nearby an
 |3.2|Liking/Saving dog profile|Like action saves dog to user’s account
 |3.3|Disliking/Skipping dog profile|Skip action loads new dog profile
 |3.4|View more information|View more info action reveals extended dog profile information
-|3.5|Linking/accessing dog PetFinder page|Link on dog profile leads user to dog’s adoption page on PetFinder.com
-|4|Saved dog profiles page|Page loads list of dog profiles user has saved to their account
+|3.5|Linking/accessing dog PetFinder page|Link on dog profile leads the user to dog’s adoption page on PetFinder.com
+|4|Saved dog profiles page|Page loads list of dog profiles the user has saved to their account
 
 ### Test Plan
 
