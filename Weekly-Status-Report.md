@@ -42,6 +42,12 @@ Group was created on October 29th, 2020
 |2.6|State Diagrams|||2 days|11/02|11/04|Stephanie|
 |2.8|CRC|||2 days|11/02|11/04|Mahmmoud|
 |2.9|TOR|||2 days|11/02|11/04|Mahmmoud|
+|3.1|Application Design|||Ivy
+|3.1|Application Design|||Stephanie
+|3.2|System Technical Requirements|||Sam
+|3.3|Scaffold with Sails|||Sam
+|3.4|API calls||cURL|Mahmmoud
+|3.5|Data Models|3.4||Mahmmoud
 
 ### Activity Summary
 |Hours|Task Name|Notes|Staff|
