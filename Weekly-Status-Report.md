@@ -69,8 +69,8 @@ Group was created on October 29th, 2020
 |1|System Technical Requirements||Sam
 |.5|Scaffold with Sails||Sam
 ||Application Design||Stephanie
-||API calls||Mahmmoud
-||Data Models||Mahmmoud
+|3|API calls| Updated methods as their V1.0 API was outdated |Mahmmoud
+|1|Data Models||Mahmmoud
 
 
 ### Team Retrospective
