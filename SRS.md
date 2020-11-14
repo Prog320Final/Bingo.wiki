@@ -175,5 +175,7 @@ Data:
 }
 ```
 
+https:\/\/dl5zpyw5k3jeb.cloudfront.net\/photos\/pets\/49785015\/1\/?bust=1605309449
+
 Notes: Returns list of dogs with default distance of 100 miles of location parameter
 
