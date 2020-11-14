@@ -137,5 +137,13 @@ List of features to be tested
 * Viewing more information
 * Linking and accessing dog PetFinder page
 
+### API Calls and Data Models
+Method : curl -d "grant_type=client_credentials&client_id={Client ID}" https://api.petfinder.com/v2/oauth2/token
+Data : { "token_type": "Bearer", "expires_in": 3600, "access_token": "eyJ0..." }
+Notes : Returns a temporary API access token to make calls
+
+Method : curl -H "Authorization: Bearer {access token}" https://api.petfinder.com/v2/animals?type=dog&location=98102
+Data : { "animals": [ { "id": 49785015, "breeds": { "primary": "Great Dane", "secondary": "Retriever" } 
+
 
 
