@@ -138,12 +138,39 @@ List of features to be tested
 * Linking and accessing dog PetFinder page
 
 ### API Calls and Data Models
-Method : curl -d "grant_type=client_credentials&client_id={Client ID}" https://api.petfinder.com/v2/oauth2/token
-Data : { "token_type": "Bearer", "expires_in": 3600, "access_token": "eyJ0..." }
-Notes : Returns a temporary API access token to make calls
 
-Method : curl -H "Authorization: Bearer {access token}" https://api.petfinder.com/v2/animals?type=dog&location=98102
-Data : { "animals": [ { "id": 49785015, "breeds": { "primary": "Great Dane", "secondary": "Retriever" } 
+Method: curl -d "grant_type=client_credentials&client_id={Client ID}" https://api.petfinder.com/v2/oauth2/token
 
+Data: 
+{
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "access_token": "eyJ0..."
+}
 
+Notes: Returns a temporary API access token to make calls
+
+Method: curl -H "Authorization: Bearer {access token}" https://api.petfinder.com/v2/animals?type=dog&location=98102
+
+Data:
+{
+  "animals": [
+    {
+      "id": 49785015,
+      "organization_id": "WA139",
+      "url": "https:\/\/www.petfinder.com\/dog\/layla-49785015\/wa\/wenatchee\/wenatchee-valley-humane-society-wa139\/?referrer_id=5aedba08-fd84-47e9-a120-f57276aeec7f",
+      "breeds": {
+        "primary": "Great Dane",
+        "secondary": "Retriever",
+      },
+      "age": "Young",
+      "gender": "Female",
+      "name": "Layla",
+      "primary_photo_cropped": {
+        "full": "https:\/\/dl5zpyw5k3jeb.cloudfront.net\/photos\/pets\/49785015\/1\/?bust=1605309449"
+      }
+  ]
+}
+
+Notes: Returns list of dogs with default distance of 100 miles of location parameter
 
