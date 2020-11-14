@@ -74,7 +74,7 @@ Group was created on October 29th, 2020
 |1|Application Design||Ivy
 |1|System Technical Requirements||Sam
 |.5|Scaffold with Sails||Sam
-||Application Design||Stephanie
+|2|Application Design||Stephanie
 |2|API calls|Using their v2 API|Mahmmoud
 |1|Data Models||Mahmmoud
 
@@ -83,3 +83,5 @@ Group was created on October 29th, 2020
 **Week 1** - We came together and assigned the roles that we will maintain over the course of this project. Mahmmoud was assigned as the Project Lead, Ivy as the Communications Lead, Sam as the Merger, and Stephanie as the Scribe. We divided up the task list so that each person was responsible for completing two tasks. All tasks got completed on time and we did not encounter any issues or challenges. 
 
 **Week 2** - For Week 2, we kept the roles we had already assigned in Week 1. We assigned tasks similarly to Week 1 - each member was responsible for 2 tasks. This worked well and we were able to get all of our diagrams completed. We met on Thursday for an additional group meeting (we had done this in Week 1 as well and plan to continue doing so). We didn't really face any issues other then learning how to use the Wiki page on GitHub, but were able to collaborate and figure it out. Our current process seems to be working well and we will continue this way for next week.
+
+**Week 3** -
