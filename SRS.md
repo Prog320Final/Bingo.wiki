@@ -171,6 +171,7 @@ Data:
       "primary_photo_cropped": {
         "full": "https:\/\/dl5zpyw5k3jeb.cloudfront.net\/photos\/pets\/49785015\/1\/?bust=1605309449"
       }
+    }
   ]
 }
 ```
