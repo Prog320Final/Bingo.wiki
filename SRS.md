@@ -160,7 +160,7 @@ Data:
   "animals": [
     {
       "id": 49785015,
-      "url": "https://www.petfinder.com/dog/layla-49785015/wa/wenatchee/wenatchee-valley-humane-society-wa139/?referrer_id=5aedba08-fd84-47e9-a120-f57276aeec7f",
+      "url": "https:\/\/www.petfinder.com\/dog\/layla-49785015\/wa\/wenatchee\/wenatchee-valley-humane-society-wa139\/?referrer_id=5aedba08-fd84-47e9-a120-f57276aeec7f",
       "breeds": {
         "primary": "Great Dane",
         "secondary": "Retriever",
@@ -169,13 +169,11 @@ Data:
       "gender": "Female",
       "name": "Layla",
       "primary_photo_cropped": {
-        "full": "https://dl5zpyw5k3jeb.cloudfront.net/photos/pets/49785015/1/?bust=1605309449"
+        "full": "https:\/\/dl5zpyw5k3jeb.cloudfront.net\/photos\/pets\/49785015\/1\/?bust=1605309449"
       }
   ]
 }
 ```
-
-https:\/\/dl5zpyw5k3jeb.cloudfront.net\/photos\/pets\/49785015\/1\/?bust=1605309449
 
 Notes: Returns list of dogs with default distance of 100 miles of location parameter
 
