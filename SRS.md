@@ -152,7 +152,7 @@ Notes: Returns a temporary API access token to make calls
 
 Method: curl -H "Authorization: Bearer {access token}" https://api.petfinder.com/v2/animals?type=dog&location=98102
 
-Data:
+```Data:
 {
   "animals": [
     {
