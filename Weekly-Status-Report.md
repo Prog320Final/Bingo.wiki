@@ -47,7 +47,7 @@ Group was created on October 29th, 2020
 |3.2|System Technical Requirements||||||Sam
 |3.3|Scaffold with Sails||||||Sam
 |3.4|API calls||cURL|3 days|11/09|11/12|Mahmmoud
-|3.5|Data Models|3.4||3 days|11/09|11/12|Mahmmoud
+|3.5|Data Models|API calls||3 days|11/09|11/12|Mahmmoud
 
 ### Activity Summary
 |Hours|Task Name|Notes|Staff|
