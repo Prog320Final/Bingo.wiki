@@ -71,7 +71,7 @@ Group was created on October 29th, 2020
 |1|Class Responsibility Collaborator||Mahmmoud
 |1|Task Object Responsibility||Mahmmoud
 | Week 3 | ----- | ----- | ----- |
-||Application Design||Ivy
+|1|Application Design||Ivy
 |1|System Technical Requirements||Sam
 |.5|Scaffold with Sails||Sam
 ||Application Design||Stephanie
