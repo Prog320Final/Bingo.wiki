@@ -150,7 +150,7 @@ Data:
 }
 ```
 
-Notes: Returns a temporary API access token to make calls
+Notes: Returns a temporary API access token to make calls. Client ID is obtained after signing up for a PetFinder API developer account at https://www.petfinder.com/developers.
 
 Method: curl -H "Authorization: Bearer {access token}" https://api.petfinder.com/v2/animals?type=dog&location=98102
 
@@ -175,5 +175,5 @@ Data:
 }
 ```
 
-Notes: Returns list of dogs with default distance of 100 miles of location parameter
+Notes: Returns list of dogs with default distance of 100 miles of location parameter. Access token is retrieved from previous API method.
 
