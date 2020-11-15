@@ -178,3 +178,6 @@ Data:
 
 Notes: Returns list of dogs with default distance of 100 miles of location parameter. Access token is retrieved from previous API method.
 
+### Beginning Application Design
+<img src="https://i.ibb.co/GFT1hsW/imgpsh-mobile-save.jpg" alt="imgpsh-mobile-save" border="0">
+
