@@ -84,4 +84,4 @@ Group was created on October 29th, 2020
 
 **Week 2** - For Week 2, we kept the roles we had already assigned in Week 1. We assigned tasks similarly to Week 1 - each member was responsible for 2 tasks. This worked well and we were able to get all of our diagrams completed. We met on Thursday for an additional group meeting (we had done this in Week 1 as well and plan to continue doing so). We didn't really face any issues other then learning how to use the Wiki page on GitHub, but were able to collaborate and figure it out. Our current process seems to be working well and we will continue this way for next week.
 
-**Week 3** -
+**Week 3** - Week 3 we continued with the same roles. This time, we split up the tasks so that Ivy and Stephanie worked on the front-end design and Mahmmoud and Sam worked more on the back-end and documentation. We weren't able to all meet for every meeting this week, but still were able to communicate what needed to be done. Next week it might help to have more active collaboration. 
