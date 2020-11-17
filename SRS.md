@@ -185,6 +185,5 @@ Notes: Returns list of dogs with default distance of 100 miles of location param
 
 ### Test Cases
 
-|ID|Unit Tested|Steps|Expected Results|Actual Results|
-| ---- | ---- | ---- | ---- | ---- |
-||||||
+|ID|Unit Tested|Preconditions|Environment|Test Data|Steps|Expected Results|Actual Results|Pass/Fail|Priority|Severity|Comments|
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
