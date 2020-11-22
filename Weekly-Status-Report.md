@@ -49,7 +49,7 @@ Group was created on October 29th, 2020
 |3.4|API calls||cURL|3 days|11/09|11/12|Mahmmoud
 |3.5|Data Models|API calls||3 days|11/09|11/12|Mahmmoud
 |3.6|Card Functionality|||3 days|11/19|11/22|Stephanie
-|4.1|Authentication|||3 days|11/17|11/20|Sam
+|4.1|Authentication(Cancelled)|||3 days|11/17|11/20|Sam
 |4.2|||||||
 |4.3|||||||
 |4.4|||||||
@@ -84,7 +84,7 @@ Group was created on October 29th, 2020
 |1|Data Models||Mahmmoud
 | Week 4 | ----- | ----- | ----- |
 ||Filters & Search||Ivy
-|8|Authentication(Discontinued)||Sam
+|8|Authentication(Cancelled)||Sam
 |3|Card Functionality||Stephanie
 ||API & Dog Class||Mahmmoud
 
