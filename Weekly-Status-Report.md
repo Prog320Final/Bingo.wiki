@@ -48,6 +48,7 @@ Group was created on October 29th, 2020
 |3.3|Scaffold with Sails||Sails|1 day|11/11|11/12|Sam
 |3.4|API calls||cURL|3 days|11/09|11/12|Mahmmoud
 |3.5|Data Models|API calls||3 days|11/09|11/12|Mahmmoud
+|3.6|Card Functionality|||3 days|11/19|11/22|Stephanie
 
 ### Activity Summary
 |Hours|Task Name|Notes|Staff|
