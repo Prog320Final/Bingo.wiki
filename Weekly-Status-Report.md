@@ -50,9 +50,9 @@ Group was created on October 29th, 2020
 |3.5|Data Models|API calls||3 days|11/09|11/12|Mahmmoud
 |3.6|Card Functionality|||3 days|11/19|11/22|Stephanie
 |4.1|Authentication(Cancelled)|||3 days|11/17|11/20|Sam
-|4.2|||||||
-|4.3|||||||
-|4.4|||||||
+|4.2|Filters & Search||||||Ivy
+|4.3|Card Functionality||||||Stephanie
+|4.4|API and Dog Class||| days|11/16|11/20|Mahmmoud
 
 ### Activity Summary
 |Hours|Task Name|Notes|Staff|
@@ -86,7 +86,7 @@ Group was created on October 29th, 2020
 |4|Filters & Search||Ivy
 |8|Authentication(Cancelled)||Sam
 |3|Card Functionality||Stephanie
-||API & Dog Class||Mahmmoud
+|8|API & Dog Class|Lots of issues involving cURL|Mahmmoud
 
 
 ### Team Retrospective
