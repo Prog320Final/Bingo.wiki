@@ -52,7 +52,7 @@ Group was created on October 29th, 2020
 |4.1|Authentication(Cancelled)|||3 days|11/17|11/20|Sam
 |4.2|Filters & Search||||||Ivy
 |4.3|Card Functionality||||||Stephanie
-|4.4|API and Dog Class||| days|11/16|11/20|Mahmmoud
+|4.4|API and Dog Class|||4 days|11/16|11/20|Mahmmoud
 
 ### Activity Summary
 |Hours|Task Name|Notes|Staff|
