@@ -188,3 +188,4 @@ Notes: Returns list of dogs with default distance of 100 miles of location param
 |ID|Unit Tested|Preconditions|Environment|Test Data|Steps|Expected Results|Actual Results|Pass/Fail|Priority|Severity|Comments|
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 |1.1|API Access Token|||API Key & Secret||Return access token|Access token was returned successfully|Pass||||
+|1.2|AP Get|1.1||Access token & Request URL||Return list of dogs|List of dogs returned with given parameters|Pass||||
