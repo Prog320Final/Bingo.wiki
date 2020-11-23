@@ -83,7 +83,7 @@ Group was created on October 29th, 2020
 |2|API calls|Using their v2 API|Mahmmoud
 |1|Data Models||Mahmmoud
 | Week 4 | ----- | ----- | ----- |
-||Filters & Search||Ivy
+|4|Filters & Search||Ivy
 |8|Authentication(Cancelled)||Sam
 |3|Card Functionality||Stephanie
 ||API & Dog Class||Mahmmoud
