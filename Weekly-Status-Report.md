@@ -78,7 +78,7 @@ Group was created on October 29th, 2020
 |1|Application Design||Ivy
 |1|System Technical Requirements||Sam
 |.5|Scaffold with Sails||Sam
-|2|Application Design||Stephanie
+|6|Application Design||Stephanie
 |2|API calls|Using their v2 API|Mahmmoud
 |1|Data Models||Mahmmoud
 | Week 4 | ----- | ----- | ----- |
