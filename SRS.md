@@ -190,3 +190,4 @@ Notes: Returns list of dogs with default distance of 100 miles of location param
 |1.1|API Access Token|||API Key & Secret||Return access token|Access token was returned successfully|Pass||||
 |1.2|API Get|1.1||Access token & Request URL||Return list of dogs|List of dogs returned with given parameters|Pass||||
 |2|Filter Button|2||Filter button appearing at the correct time||Displays all filter options|User can see all options|Pass||||
+|3|Card Swipe|||Card able to "swipe" to right or left||Card can be clicked and dragged either right or left|Card swipes in both directions|Pass||||
