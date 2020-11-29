@@ -192,3 +192,4 @@ Notes: Returns list of dogs with default distance of 100 miles of location param
 |2|Filter Button|2||Filter button appearing at the correct time||Displays all filter options|User can see all options|Pass||||
 |3.1|Card Swipe|||Card able to "swipe" to right or left||Card can be clicked and dragged either right or left|Card swipes in both directions|Pass||||
 |3.2|Card Like/Not Like|||Card can be "liked" or not liked||When dragged to right, card gets saved as "liked". When dragged to left, card gets tossed. New card appears.||||||
+|3.3|Card Like Button|||Like button able to be clicked||Like button can be clicked and card swipes to right.|||||
