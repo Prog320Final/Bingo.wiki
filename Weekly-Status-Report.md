@@ -85,7 +85,12 @@ Group was created on October 29th, 2020
 |4|Filters & Search||Ivy
 |8|Authentication(Cancelled)||Sam
 |4|Card Functionality|Still needs formatting work done in jQuery Mobile|Stephanie
-|8|API & Dog Class|Lots of issues involving cURL|Mahmmoud
+|8|API & Dog Class||Mahmmoud
+| Week 5 | ----- | ----- | ----- |
+||||Ivy
+||||Sam
+||||Stephanie
+||||Mahmmoud
 
 
 ### Team Retrospective
