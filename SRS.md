@@ -191,6 +191,6 @@ Notes: Returns list of dogs with default distance of 100 miles of location param
 |1.2|API Get|1.1||Access token & Request URL||Return list of dogs|List of dogs returned with given parameters|Pass||||
 |2|Filter Button|2||Filter button appearing at the correct time||Displays all filter options|User can see all options|Pass||||
 |3.1|Card Swipe|||Card able to "swipe" to right or left||Card can be clicked and dragged either right or left.|Card swipes in both directions|Pass||||
-|3.2|Card Like/Not Like|||Card can be "liked" or not liked||When dragged to right, card gets saved as "liked". When dragged to left, card gets tossed. New card appears.||||||
-|3.3|Card Like Button|||Like button (heart) able to be clicked||Like button can be clicked and card swipes to right. New card appears.|||||
-|3.4|Card Dislike Button|||Dislike button ("X") able to be clicked||Dislike button can be clicked and card swipes to left. New card appears.|||||
+|3.2|Card Like/Not Like|3.1||Card can be "liked" or not liked||When dragged to right, card gets saved as "liked". When dragged to left, card gets tossed. New card appears.|When dragged to right, card is "liked" and saved. When dragged to left, card is discarded. New card appears.|Pass||||
+|3.3|Card Like Button|||Like button (heart) able to be clicked||Like button can be clicked and card swipes to right. New card appears.|Button is clicked and card swipes to right, is saved. New card appears.|Pass|||
+|3.4|Card Dislike Button|||Dislike button ("X") able to be clicked||Dislike button can be clicked and card swipes to left. New card appears.|Button is clicked and card swipes left, new card appears.|Pass|||
