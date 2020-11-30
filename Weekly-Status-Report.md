@@ -88,7 +88,7 @@ Group was created on October 29th, 2020
 |8|API & Dog Class||Mahmmoud
 | Week 5 | ----- | ----- | ----- |
 ||||Ivy
-||||Sam
+|6|Displaying API information on dog cards|(incomplete)|Sam
 ||||Stephanie
 ||||Mahmmoud
 
