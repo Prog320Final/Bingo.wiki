@@ -55,7 +55,7 @@ Group was created on October 29th, 2020
 |5.1|||||||Sam
 |5.2|||||||Stephanie
 |5.3|||||||Ivy
-|5.4|Applying Filters & Sending Requests|||4 days|11/24|11/28|Mahmmoud
+|5.4|Applying Filters & Sending Requests|API calls, Filters & search||4 days|11/24|11/28|Mahmmoud
 
 ### Activity Summary
 |Hours|Task Name|Notes|Staff|
