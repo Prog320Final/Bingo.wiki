@@ -53,7 +53,7 @@ Group was created on October 29th, 2020
 |4.3|Card Functionality|||3 days|11/19|11/22|Stephanie
 |4.4|API and Dog Class|||4 days|11/16|11/20|Mahmmoud
 |5.1|||||||Sam
-|5.2|Front-end & GVM||3 days||11/26|11/29|Stephanie
+|5.2|Front-end & GVM|||3 days|11/26|11/29|Stephanie
 |5.3|||||||Ivy
 |5.4|Applying Filters & Sending Requests|API calls, Filters & search||4 days|11/24|11/28|Mahmmoud
 
