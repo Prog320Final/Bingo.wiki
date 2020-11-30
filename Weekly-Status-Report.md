@@ -90,7 +90,7 @@ Group was created on October 29th, 2020
 ||||Ivy
 |6|Displaying API information on dog cards|(incomplete)|Sam
 ||||Stephanie
-||||Mahmmoud
+|6|Applying Filters & Sending Requests||Mahmmoud
 
 
 ### Team Retrospective
