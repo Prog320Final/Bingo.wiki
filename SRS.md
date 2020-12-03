@@ -127,15 +127,17 @@ The Test Plan will describe the team’s methodology, documentation, cycle, and 
 Each week, Mahmmoud will meet and discuss the conduct unit tests on the application. The tester will list the features being tested, the requirements, assumptions, and steps taken to perform the test with an expected. After the test is performed, the tester will compare the expected results to the actual results, note what went wrong, and re-conduct testing to solve or find the root cause of the issue.
 
 List of features to be tested
-* User account creation
-* User account login
 * Basic search
 * Filtered search
 * Skipping dog profile
 * Liking/Saving dog profile
 * Adding and viewing saved dogs page
-* Viewing more information
 * Linking and accessing dog PetFinder page
+Features that were cut
+* User account creation
+* User account login
+* Viewing more information
+* Editing the save dogs list
 
 ### API Calls and Data Models
 
