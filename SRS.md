@@ -133,6 +133,7 @@ List of features to be tested
 * Liking/Saving dog profile
 * Adding and viewing saved dogs page
 * Linking and accessing dog PetFinder page
+
 Features that were cut
 * User account creation
 * User account login
