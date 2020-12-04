@@ -95,7 +95,11 @@ Group was created on October 29th, 2020
 |6|Displaying API information on dog cards|(incomplete)|Sam
 |3.5|Front-end & GVM|Couldn't get app onto GVM|Stephanie
 |6|Applying Filters & Sending Requests||Mahmmoud
-
+| Week 6 | ----- | ----- | ----- |
+||||Ivy
+||||Sam
+||PowerPoint presentation||Stephanie
+||||Mahmmoud
 
 ### Team Retrospective
 **Week 1** - We came together and assigned the roles that we will maintain over the course of this project. Mahmmoud was assigned as the Project Lead, Ivy as the Communications Lead, Sam as the Merger, and Stephanie as the Scribe. We divided up the task list so that each person was responsible for completing two tasks. All tasks got completed on time and we did not encounter any issues or challenges. 
@@ -107,3 +111,5 @@ Group was created on October 29th, 2020
 **Week 4** - This week we kept the same roles. We divided up tasks so that Ivy would be in charge of getting the filter function to work, Sam would work on authentication, Mahmmoud would continue work on API calls, and Stephanie would work on the main card swiping functionality. We had some difficulty collaborating on the front-end and figuring out which framework to proceed with, but ended up with a decision to use jQuery Mobile. Once that was decided, it was easier for Ivy and Stephanie to combine their code. In general, we struggled a bit this week with some of the tasks. We weren't able to get the authentication to work and the card formatting still needs to be adjusted. We have decided not to continue working on authentication. Next week we will be working on integrating the front-end and back-end into our sails app. We will need to continue actively collaborating through Microsoft Teams. 
 
 **Week 5** - This week did not work out as well as previous weeks. We kept the same roles, but had some issues and ended up not assigning specific tasks for everyone. It was difficult to collaborate and I think the team struggled a lot this week. Next week, we need to focus on better communication so that we are able to integrate the front-end and back-end.
+
+**Week 6** -
