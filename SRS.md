@@ -12,8 +12,7 @@ Users can make an account with Bingo, add a profile with their name, email addre
 In this version of Bingo, users are given contact information for the local shelters where they find pet matches. At this time, Bingo does not provide its own messaging system to contact shelters. 
 
 ### Use Case Scenario
-
-<img src="https://i.ibb.co/gPVKjnX/Screen-Shot-2020-11-05-at-3-14-57-PM.png" alt="Screen-Shot-2020-11-05-at-3-14-57-PM" border="0">
+<img src="https://user-images.githubusercontent.com/49166726/101299572-87306180-37e7-11eb-9fef-ced397acb793.jpeg" alt="Screen-Shot-2020-11-05-at-3-14-57-PM" border="0">
 
 ### Activity Flow Diagram
 
