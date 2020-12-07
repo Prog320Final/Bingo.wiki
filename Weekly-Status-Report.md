@@ -98,7 +98,7 @@ Group was created on October 29th, 2020
 | Week 6 | ----- | ----- | ----- |
 ||PowerPoint Presentation||Ivy
 |3|Saved List||Sam
-||PowerPoint presentation||Stephanie
+|2|PowerPoint Presentation||Stephanie
 ||Configured dog cards and functionality||Mahmmoud
 
 ### Team Retrospective
@@ -112,4 +112,4 @@ Group was created on October 29th, 2020
 
 **Week 5** - This week did not work out as well as previous weeks. We kept the same roles, but had some issues and ended up not assigning specific tasks for everyone. It was difficult to collaborate and I think the team struggled a lot this week. Next week, we need to focus on better communication so that we are able to integrate the front-end and back-end.
 
-**Week 6** -
+**Week 6** - During Week 6, the app was completed by Mahmmoud and Sam. Ivy and Stephanie worked on the PowerPoint for the final presentation. Group meetings went well and communication was much better than last week. Next week, we will continue as we have been and meet to go over the final presentation/final submission details.
