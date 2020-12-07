@@ -57,7 +57,7 @@ Group was created on October 29th, 2020
 |5.3|||||||Ivy
 |5.4|Applying Filters & Sending Requests|API calls, Filters & search||4 days|11/24|11/28|Mahmmoud
 |6.1|Saved List||||||Sam
-|6.2|PowerPoint Presentation||||||Stephanie
+|6.2|PowerPoint Presentation|||4 days|11/30|12/3|Stephanie
 |6.2|PowerPoint Presentation||||||Ivy
 |6.3|Configured dog cards and functionality|||4 days|11/30|12/3|Mahmmoud
 
