@@ -93,12 +93,9 @@ The system must be able to search within a radius from a location, for nearby an
 |3.3|System presents a way to dislike/skip dog profile|System presents 'skip' button to left of dog photo
 |3.3.1|System presents next dog to search results|System skips addDogToList function and returns next dog in search list to page
 |3.4|System presents the ability to view more information|System returns additional information of dog when photo is clicked
-|4|System presents a link to edit account and view saved list|Hamburger menu is presented on page in top right corner
-|4.1|System presents dropdown menu when hamburger menu is clicked|Dropdown menu function is returned on page
 |4.1.1|System presents saved list on click|System returns URL of saved list to page
-|4.1.2|System presents edit account on click|System returns URL of edit account to page
 |5|System presents list of the user's saved dogs|System returns save dog information from PetFinder API in list fromat on list page
-|6|System presents a way to edit user's username|Update function is returned on page
+
 
 ### Test Plan/Requirements
 
