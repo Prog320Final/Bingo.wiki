@@ -16,7 +16,7 @@ In this version of Bingo, users are given contact information for the local shel
 
 ### Activity Flow Diagram
 
-<img src="https://i.imgur.com/XblEGKA.png" alt="Screen-Shot-2020-11-05-at-3-23-40-PM" border="0">
+<img src="https://i.imgur.com/BMH2O7J.png" alt="Screen-Shot-2020-11-05-at-3-23-40-PM" border="0">
 
 ### State Diagram
 <img src="https://i.ibb.co/5FKLPk8/Screen-Shot-2020-11-05-at-3-26-44-PM.png" alt="Screen-Shot-2020-11-05-at-3-26-44-PM" border="0">
