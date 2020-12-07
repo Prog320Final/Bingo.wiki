@@ -52,10 +52,14 @@ Group was created on October 29th, 2020
 |4.2|Filters & Search||||||Ivy
 |4.3|Card Functionality|||3 days|11/19|11/22|Stephanie
 |4.4|API and Dog Class|||4 days|11/16|11/20|Mahmmoud
-|5.1|||||||Sam
+|5.1|Displaying API information on dog cards||||||Sam
 |5.2|Front-end & GVM|||3 days|11/26|11/29|Stephanie
 |5.3|||||||Ivy
 |5.4|Applying Filters & Sending Requests|API calls, Filters & search||4 days|11/24|11/28|Mahmmoud
+|6.1|Saved List||||||Sam
+|6.2|PowerPoint Presentation||||||Stephanie
+|6.2|PowerPoint Presentation||||||Ivy
+|6.3|Configured dog cards and functionality|||4 days|11/30|12/3|Mahmmoud
 
 ### Activity Summary
 |Hours|Task Name|Notes|Staff|
@@ -99,7 +103,7 @@ Group was created on October 29th, 2020
 ||PowerPoint Presentation||Ivy
 |3|Saved List||Sam
 |2|PowerPoint Presentation||Stephanie
-||Configured dog cards and functionality||Mahmmoud
+|6|Configured dog cards and functionality||Mahmmoud
 
 ### Team Retrospective
 **Week 1** - We came together and assigned the roles that we will maintain over the course of this project. Mahmmoud was assigned as the Project Lead, Ivy as the Communications Lead, Sam as the Merger, and Stephanie as the Scribe. We divided up the task list so that each person was responsible for completing two tasks. All tasks got completed on time and we did not encounter any issues or challenges. 
