@@ -192,4 +192,4 @@ Notes: Returns list of dogs with default distance of 100 miles of location param
 |3.2|Card Like/Not Like|3.1||Card can be "liked" or not liked||When dragged to right, card gets saved as "liked". When dragged to left, card gets tossed. New card appears.|When dragged to right, card is "liked" and saved. When dragged to left, card is discarded. New card appears.|Pass||||
 |3.3|Card Like Button|||Like button (heart) able to be clicked||Like button can be clicked and card swipes to right. New card appears.|Button is clicked and card swipes to right, is saved. New card appears.|Pass|||
 |3.4|Card Dislike Button|||Dislike button ("X") able to be clicked||Dislike button can be clicked and card swipes to left. New card appears.|Button is clicked and card swipes left, new card appears.|Pass|||
-|4.1|Save dog to list on swipe/like|||Like button (heart) clicked or card swiped to the right|Pass||||
+|4.1|Save dog to list on swipe/like|||Like button (heart) clicked or card swiped to the right||Dog card is saved to list and displayed on saved dogs page with a link to the adoption page|Dog info successfully saved and linked to list page|Pass|
