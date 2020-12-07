@@ -44,8 +44,6 @@ In this version of Bingo, users are given contact information for the local shel
 | Class | Collaborator | Responsibility |
 | ---- | ---- | ---- |
 | Dog || get, save and return the name, breed, gender, and location of a dog |
-| UserAccount | Dog | store and return information of saved dogs |
-
 
 ### Task Object Responsibility
 
@@ -62,8 +60,8 @@ Bingo is a proof of concept to show how such a pet finding app could work given 
 
 ### List of Steps
 
-If the user has an account
-User logs on 
+Users opens the app
+User navigates to search page
 User fills out the search requirements for what dog they are looking for
 Search requirements
 * Zip Code
@@ -107,15 +105,13 @@ The system must be able to search within a radius from a location, for nearby an
 |ID|Requirement|Test
 | ---- | ---- | ---- |
 |1|Launch app|Home page loads successfully
-|2|Account creation|Registration successful
-|2.1|Account login|Login successful
-|3|Search|Search page loads successfully
-|3.1|Filtered search|Search reloads with filter parameters
-|3.2|Liking/Saving dog profile|Like action saves dog to user’s account
-|3.3|Disliking/Skipping dog profile|Skip action loads new dog profile
-|3.4|View more information|View more info action reveals extended dog profile information
-|3.5|Linking/accessing dog PetFinder page|Link on dog profile leads the user to dog’s adoption page on PetFinder.com
-|4|Saved dog profiles page|Page loads list of dog profiles the user has saved to their account
+|2|Search|Search page loads successfully
+|2.1|Filtered search|Search reloads with filter parameters
+|2.2|Liking/Saving dog profile|Like action saves dog to user’s account
+|2.3|Disliking/Skipping dog profile|Skip action loads new dog profile
+|2.4|View more information|View more info action reveals extended dog profile information
+|2.5|Linking/accessing dog PetFinder page|Link on dog profile leads the user to dog’s adoption page on PetFinder.com
+|3|Saved dog profiles page|Page loads list of dog profiles the user has saved to their session
 
 ### Test Plan
 
