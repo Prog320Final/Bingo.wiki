@@ -104,6 +104,8 @@ Group was created on October 29th, 2020
 |3|Saved List||Sam
 |2|PowerPoint Presentation||Stephanie
 |6|Configured dog cards and functionality||Mahmmoud
+| Week 7 | ----- | ----- | ----- |
+|4|Final Presentation||All Team Members
 
 ### Team Retrospective
 **Week 1** - We came together and assigned the roles that we will maintain over the course of this project. Mahmmoud was assigned as the Project Lead, Ivy as the Communications Lead, Sam as the Merger, and Stephanie as the Scribe. We divided up the task list so that each person was responsible for completing two tasks. All tasks got completed on time and we did not encounter any issues or challenges. 
